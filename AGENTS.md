@@ -69,7 +69,7 @@ mvn clean                # 清理构建
 各模块没有配置 exec 插件，`App.main` 通过 IDE 运行。
 
 ## 提交规范（必须）
-- **提交前加载 `git-commit` 技能**（`.agents/skills/git-commit/SKILL.md`），按其中流程执行；也可用 `/commit` 命令触发
+- **提交前加载 `git-commit` 技能**（`.agents/skills/git-commit/SKILL.md`），按其中流程执行；OpenCode 中也可用 `/commit` 命令触发（定义在 `opencode.json` 的 `commands.commit`）
 - 消息格式：Conventional Commits + 中文描述，如 `feat(game-character): 实现英雄工厂与属性成长`
 - 改动的 `*.java` 需先经 IDEA MCP 的 `reformat_file` + `lint_files` 处理；**排除** `pom.xml`、`*.properties`（IDE 的 XML 格式化会把 Tab 换成空格）
 - 禁止 `git add -A` / `git add .`，必须显式列路径
