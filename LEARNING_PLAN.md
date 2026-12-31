@@ -1,8 +1,9 @@
-# 创建型设计模式学习计划
+# Java 设计模式学习计划
 
 > 基于 [iluwatar/java-design-patterns](https://github.com/iluwatar/java-design-patterns) 项目
-> 制定日期：2026-08-17（2026-12-31 聚焦创建型模式）
-> 目标：掌握 6 个创建型模式，通过阅读源码 + 动手实践理解"对象怎么创建"
+> 制定日期：2026-08-17
+> 目标：系统学习 Java 设计模式（创建型 → 结构型 → 行为型），通过阅读源码 + 动手实践掌握核心设计模式
+> 当前阶段：**创建型模式（Creational）**，后续依次学习结构型、行为型模式
 
 ---
 
@@ -65,7 +66,7 @@ design-patterns-learning/
 
 ---
 
-## 二、学习路线图：创建型模式
+## 二、当前阶段：创建型模式（Creational）
 
 > 创建型模式关注"对象怎么创建"，将对象的创建和使用分离。
 
@@ -86,6 +87,8 @@ design-patterns-learning/
 
 > 当前进度：已有 `GameConfig` 单例、`HeroFactory` / `AgilityHeroFactory`、英雄类与 `Equipment`；
 > 待完成 `App` 演示入口、Builder 装备构建、Prototype 模板克隆，并补齐测试（验收要求至少 8 个用例）。
+
+> 完成创建型阶段后，依次进入结构型（Structural）、行为型（Behavioral）阶段；对应模块在进入该阶段时再添加。
 
 ---
 

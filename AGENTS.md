@@ -4,14 +4,14 @@
 **分支：** master
 
 ## 概述
-Java 设计模式学习项目，基于 iluwatar/java-design-patterns，当前只保留创建型模式（Creational）。Maven 多模块结构，使用 Java 25、Lombok、Spring Boot 4.1.0 父 POM（非 Spring Boot 项目）。
+Java 设计模式学习项目，基于 iluwatar/java-design-patterns，Maven 多模块结构，按创建型 → 结构型 → 行为型顺序学习全部设计模式。当前处于创建型阶段，仓库目前只包含 `creational/` 模块（后续阶段模块待添加）。使用 Java 25、Lombok、Spring Boot 4.1.0 父 POM（非 Spring Boot 项目）。
 
 ## 结构
 ```
 design-patterns-learning/
-├── creational/          # 创建型模式（6 个模式 + 1 个阶段实践项目）
+├── creational/          # 当前阶段：创建型模式（6 个模式 + 1 个阶段实践项目）
 ├── pom.xml              # 根 POM，声明 7 个模块
-├── LEARNING_PLAN.md     # 创建型模式学习计划
+├── LEARNING_PLAN.md     # 学习计划（当前阶段：创建型）
 ├── AGENTS.md            # 本文件
 └── README.md            # 项目说明
 ```
@@ -19,7 +19,7 @@ design-patterns-learning/
 ## 查找指南
 | 任务 | 位置 | 备注 |
 |------|------|------|
-| 学习计划 | `LEARNING_PLAN.md` | 创建型 6 个模式的学习路线 |
+| 学习计划 | `LEARNING_PLAN.md` | 总体路线与当前创建型阶段的学习安排 |
 | 模块约定 | `creational/AGENTS.md` | 创建型模块的约定与反模式 |
 | 提交规范 | `.opencode/skills/git-commit/` | 提交流程、消息格式、hooks 说明 |
 | 构建配置 | `pom.xml` | Java 25、Lombok、ASM 9.10.1 |
