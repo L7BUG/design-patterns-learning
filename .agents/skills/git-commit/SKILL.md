@@ -1,6 +1,6 @@
 ---
-name: Git 提交规范
-description: 按 Conventional Commits + 中文描述创建 git 提交，提交前用 IntelliJ IDEA 的 MCP 工具（reformat_file / lint_files）格式化与检查。当用户要求提交代码、commit、整理提交历史，或需要决定提交信息格式时使用。
+name: git-commit
+description: 按 Conventional Commits + 中文描述提交改动，提交前做格式化与 lint 检查。当用户要求 commit、提交代码或整理提交历史时使用。
 ---
 
 # 提交流程（按序执行，不要跳步）
@@ -58,7 +58,7 @@ mvn -o -q -pl creational/game-character test
 ## 5. 暂存：显式列路径
 
 ```bash
-git add .opencode/ AGENTS.md          # ✅ 显式路径
+git add .agents/ AGENTS.md            # ✅ 显式路径
 ```
 
 **禁止** `git add -A`、`git add .`、`git add --all`——本项目存在误建目录被一并暂存的实际风险。
