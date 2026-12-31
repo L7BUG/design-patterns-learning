@@ -10,18 +10,16 @@ Java 设计模式学习项目，基于 iluwatar/java-design-patterns，Maven 多
 ## 结构
 ```
 design-patterns-learning/
-├── creational/          # 创建型模式（6个模块，全部完成）
-├── structural/          # 结构型模式（7个模块，2个完成）
-├── behavioral/          # 行为型模式（11个模块，全部空骨架）
-├── pom.xml              # 根 POM，声明 24 个模块
-├── LEARNING_PLAN.md     # 6 周学习计划
-└── README.md            # 项目说明（进度表已过时）
+├── creational/          # 创建型模式（6 个模式 + 1 个阶段实践项目）
+├── pom.xml              # 根 POM，声明 7 个模块
+├── LEARNING_PLAN.md     # 创建型模式学习计划
+└── README.md            # 项目说明
 ```
 
 ## 查找指南
 | 任务 | 位置 | 备注 |
 |------|------|------|
-| 学习计划 | `LEARNING_PLAN.md` | 36 个模式的学习路线 |
+| 学习计划 | `LEARNING_PLAN.md` | 创建型 6 个模式的学习路线 |
 | 提交规范 | `.opencode/skills/git-commit/` | 提交流程、消息格式、hooks 说明 |
 | 构建配置 | `pom.xml` | Java 25、Lombok、ASM 9.10.1 |
 | 编辑器配置 | `.editorconfig` | Tab 缩进、UTF-8、LF |
@@ -44,10 +42,8 @@ design-patterns-learning/
 - **Java 25**：`maven.compiler.source/target = 25`，需 JDK 25
 
 ## 反模式（本项目）
-- **空骨架模块**：16/24 模块只有 pom.xml，无 src/（5 structural + 11 behavioral）
-- **POM 重复**：8 个完整模块各自声明 junit-jupiter + surefire（违反 DRY）
+- **POM 重复**：7 个模块各自声明 junit-jupiter + surefire（违反 DRY）
 - **非 Spring Boot**：误用 spring-boot-starter-parent 4.1.0 作父 POM
-- **进度表过时**：README/LEARNING_PLAN 进度与实际不符
 
 ## 命令
 ```bash

@@ -55,20 +55,12 @@ design-patterns-learning/
 │   ├── singleton/
 │   ├── builder/
 │   └── ...
-├── structural/
-│   ├── adapter/
-│   ├── decorator/
-│   └── ...
-├── behavioral/
-│   ├── strategy/
-│   ├── observer/
-│   └── ...
 └── LEARNING_PLAN.md                 # 本文件
 ```
 
 ---
 
-## 二、学习路线图（共 6 周）
+## 二、学习路线图：创建型模式
 
 ### 🟢 第一阶段：创建型模式（Creational）— 第 1 周
 
@@ -91,102 +83,6 @@ design-patterns-learning/
 
 ---
 
-### 🟡 第二阶段：结构型模式（Structural）— 第 2 周
-
-> 结构型模式关注"对象如何组合"，用更大的结构来实现新功能。
-
-| 序号 | 模式 | 难度 | 预计时间 | 重要度 | 说明 |
-|------|------|------|---------|--------|------|
-| 7 | **Adapter 适配器** | ⭐⭐ | 0.5天 | ⭐⭐⭐⭐⭐ | 接口转换，最常用 |
-| 8 | **Decorator 装饰器** | ⭐⭐ | 1天 | ⭐⭐⭐⭐⭐ | 动态增强功能，IO 流就是典型 |
-| 9 | **Proxy 代理** | ⭐⭐ | 1天 | ⭐⭐⭐⭐⭐ | Spring AOP 核心，非常重要 |
-| 10 | **Facade 外观** | ⭐ | 0.5天 | ⭐⭐⭐⭐ | 简化复杂系统调用 |
-| 11 | **Composite 组合** | ⭐⭐ | 0.5天 | ⭐⭐⭐⭐ | 树形结构，如文件系统 |
-| 12 | **Flyweight 享元** | ⭐⭐⭐ | 0.5天 | ⭐⭐⭐ | 共享细粒度对象，节省内存 |
-| 13 | **Bridge 桥接** | ⭐⭐⭐ | 1天 | ⭐⭐⭐ | 抽象与实现分离 |
-
-**阶段实践项目**：实现一个「数据格式转换器」
-- 用 Adapter 适配不同格式的数据源（CSV/JSON/XML）
-- 用 Decorator 给转换器添加压缩、加密功能
-- 用 Facade 提供统一的转换接口
-- 用 Proxy 实现日志记录和缓存
-
----
-
-### 🔴 第三阶段：行为型模式（Behavioral）— 第 3-4 周
-
-> 行为型模式关注"对象之间如何通信"，定义对象间的职责分配和交互方式。
-
-#### 第 3 周：核心行为型模式
-
-| 序号 | 模式 | 难度 | 预计时间 | 重要度 | 说明 |
-|------|------|------|---------|--------|------|
-| 14 | **Strategy 策略** | ⭐⭐ | 0.5天 | ⭐⭐⭐⭐⭐ | 算法可替换，消除 if-else |
-| 15 | **Observer 观察者** | ⭐⭐ | 1天 | ⭐⭐⭐⭐⭐ | 事件驱动，Spring Event 基础 |
-| 16 | **Command 命令** | ⭐⭐ | 1天 | ⭐⭐⭐⭐ | 操作封装，支持撤销/重做 |
-| 17 | **Template Method 模板方法** | ⭐ | 0.5天 | ⭐⭐⭐⭐ | 定义算法骨架，子类填充细节 |
-| 18 | **Chain of Responsibility 责任链** | ⭐⭐ | 1天 | ⭐⭐⭐⭐ | 过滤器/审批链 |
-
-#### 第 4 周：进阶行为型模式
-
-| 序号 | 模式 | 难度 | 预计时间 | 重要度 | 说明 |
-|------|------|------|---------|--------|------|
-| 19 | **Mediator 中介者** | ⭐⭐ | 0.5天 | ⭐⭐⭐ | 对象间解耦，如聊天室 |
-| 20 | **State 状态** | ⭐⭐ | 0.5天 | ⭐⭐⭐⭐ | 状态机，替代复杂条件分支 |
-| 21 | **Visitor 访问者** | ⭐⭐⭐ | 1天 | ⭐⭐⭐ | 数据结构与操作分离 |
-| 22 | **Iterator 迭代器** | ⭐⭐ | 0.5天 | ⭐⭐⭐⭐ | 统一遍历接口 |
-| 23 | **Memento 备忘录** | ⭐⭐ | 0.5天 | ⭐⭐⭐ | 保存/恢复状态 |
-| 24 | **Interpreter 解释器** | ⭐⭐⭐ | 0.5天 | ⭐⭐ | DSL 实现 |
-
-**阶段实践项目**：实现一个「电商订单系统」
-- 用 Strategy 实现不同支付方式和折扣策略
-- 用 Observer 实现订单状态变更通知（邮件/短信/推送）
-- 用 Command 实现订单操作（下单/取消/退款）
-- 用 Chain of Responsibility 实现订单校验链（库存/余额/风控）
-- 用 State 实现订单状态机（待支付→已支付→已发货→已完成）
-
----
-
-### 🔵 第五阶段：并发/线程模式（Concurrency）— 第 5 周
-
-> 这是 iluwatar 项目的一大特色，超出 GoF 经典范畴。
-
-| 序号 | 模式 | 难度 | 预计时间 | 重要度 | 说明 |
-|------|------|------|---------|--------|------|
-| 25 | **Double-Checked Locking** | ⭐⭐ | 0.5天 | ⭐⭐⭐⭐ | 线程安全的延迟初始化 |
-| 26 | **Thread Pool 线程池** | ⭐⭐ | 0.5天 | ⭐⭐⭐⭐⭐ | 理解 ExecutorService |
-| 27 | **Producer-Consumer 生产者消费者** | ⭐⭐ | 0.5天 | ⭐⭐⭐⭐ | 经典并发模型 |
-| 28 | **Active Object 主动对象** | ⭐⭐⭐ | 1天 | ⭐⭐⭐ | 异步方法调用 |
-| 29 | **Guarded Suspension 保护暂停** | ⭐⭐⭐ | 0.5天 | ⭐⭐⭐ | 等待-通知机制 |
-| 30 | **Master-Worker 主从** | ⭐⭐⭐ | 0.5天 | ⭐⭐⭐ | 并行计算模型 |
-
-**阶段实践项目**：实现一个「异步文件处理系统」
-- 用 Thread Pool 管理并发下载任务
-- 用 Producer-Consumer 实现任务队列
-- 用 Double-Checked Locking 实现配置缓存
-
----
-
-### ⚫ 第六阶段：架构模式 + 项目实战 — 第 6 周
-
-> 从代码级模式上升到架构级模式，综合运用。
-
-| 序号 | 模式 | 难度 | 预计时间 | 重要度 | 说明 |
-|------|------|------|---------|--------|------|
-| 31 | **MVC** | ⭐⭐ | 0.5天 | ⭐⭐⭐⭐⭐ | 最经典的架构模式 |
-| 32 | **Repository 仓库** | ⭐⭐ | 0.5天 | ⭐⭐⭐⭐⭐ | 数据访问抽象 |
-| 33 | **Data Transfer Object** | ⭐ | 0.5天 | ⭐⭐⭐⭐⭐ | 数据传输对象 |
-| 34 | **Dependency Injection** | ⭐⭐ | 0.5天 | ⭐⭐⭐⭐⭐ | Spring 核心 |
-| 35 | **CQRS** | ⭐⭐⭐ | 0.5天 | ⭐⭐⭐ | 读写分离 |
-| 36 | **Event Sourcing** | ⭐⭐⭐ | 0.5天 | ⭐⭐⭐ | 事件溯源 |
-
-**阶段综合实战**：使用 Spring Boot 实现一个完整的「博客系统」
-- 综合运用前面学到的所有模式
-- 分层架构：Controller → Service → Repository
-- DTO 传输、策略模式排序、观察者事件通知等
-
----
-
 ## 三、学习节奏与时间安排
 
 ### 每日学习时间建议
@@ -203,16 +99,11 @@ design-patterns-learning/
 📝 20min  — 写学习笔记，总结关键点
 ```
 
-### 六周时间线总览
+### 时间线总览
 
 | 周 | 阶段 | 模式数 | 核心产出 |
 |----|------|--------|---------|
 | 第 1 周 | 创建型模式 | 6 个 | 游戏角色创建系统 |
-| 第 2 周 | 结构型模式 | 7 个 | 数据格式转换器 |
-| 第 3 周 | 行为型模式（上） | 5 个 | 电商订单系统（上） |
-| 第 4 周 | 行为型模式（下） | 6 个 | 电商订单系统（下） |
-| 第 5 周 | 并发模式 | 6 个 | 异步文件处理系统 |
-| 第 6 周 | 架构模式 + 实战 | 6 个 | 博客系统综合实战 |
 
 ---
 
@@ -233,16 +124,9 @@ design-patterns-learning/
 ```
 必学（面试+工作都用）：
   Singleton → Factory Method → Abstract Factory → Builder
-  → Strategy → Observer → Decorator → Proxy → Adapter
-  → Template Method → Command → Chain of Responsibility
 
-重要（提升代码质量）：
-  Facade → Composite → State → Mediator
-  → Flyweight → Bridge → Prototype
-
-进阶（架构设计）：
-  CQRS → Event Sourcing → Repository → MVC
-  → Thread Pool → Active Object → Producer-Consumer
+补充（理解创建型全貌）：
+  Prototype → Factory Kit
 ```
 
 ---
@@ -290,36 +174,6 @@ design-patterns-learning/
 | 4 | Builder | ⬜ 未开始 | | | |
 | 5 | Prototype | ⬜ 未开始 | | | |
 | 6 | Factory Kit | ⬜ 未开始 | | | |
-| 7 | Adapter | ⬜ 未开始 | | | |
-| 8 | Decorator | ⬜ 未开始 | | | |
-| 9 | Proxy | ⬜ 未开始 | | | |
-| 10 | Facade | ⬜ 未开始 | | | |
-| 11 | Composite | ⬜ 未开始 | | | |
-| 12 | Flyweight | ⬜ 未开始 | | | |
-| 13 | Bridge | ⬜ 未开始 | | | |
-| 14 | Strategy | ⬜ 未开始 | | | |
-| 15 | Observer | ⬜ 未开始 | | | |
-| 16 | Command | ⬜ 未开始 | | | |
-| 17 | Template Method | ⬜ 未开始 | | | |
-| 18 | Chain of Responsibility | ⬜ 未开始 | | | |
-| 19 | Mediator | ⬜ 未开始 | | | |
-| 20 | State | ⬜ 未开始 | | | |
-| 21 | Visitor | ⬜ 未开始 | | | |
-| 22 | Iterator | ⬜ 未开始 | | | |
-| 23 | Memento | ⬜ 未开始 | | | |
-| 24 | Interpreter | ⬜ 未开始 | | | |
-| 25 | Double-Checked Locking | ⬜ 未开始 | | | |
-| 26 | Thread Pool | ⬜ 未开始 | | | |
-| 27 | Producer-Consumer | ⬜ 未开始 | | | |
-| 28 | Active Object | ⬜ 未开始 | | | |
-| 29 | Guarded Suspension | ⬜ 未开始 | | | |
-| 30 | Master-Worker | ⬜ 未开始 | | | |
-| 31 | MVC | ⬜ 未开始 | | | |
-| 32 | Repository | ⬜ 未开始 | | | |
-| 33 | Data Transfer Object | ⬜ 未开始 | | | |
-| 34 | Dependency Injection | ⬜ 未开始 | | | |
-| 35 | CQRS | ⬜ 未开始 | | | |
-| 36 | Event Sourcing | ⬜ 未开始 | | | |
 
 ---
 
